@@ -4,16 +4,16 @@
 /*              https://github.com/Luqqzin/Luqqzstrap          
 /* -------------------------------------------------------------
 /*  Dumped With     : Luqqzstrap Native PE Dumper v1.0
-/*  Roblox Version  : version-2c6fd5e09aaf4cfa
-/*  Dumped At       : 11:35 01/12/2026 (GMT)
-/*  Total Offsets   : 14490
+/*  Roblox Version  : version-a6be0dc9d0dd480e
+/*  Dumped At       : 09:27 02/12/2026 (GMT)
+/*  Total Offsets   : 14492
 /* =============================================================
 */
 
 #include <cstdint>
 #include <string>
 namespace FFlagOffsets {
-    inline std::string ClientVersion = "version-2c6fd5e09aaf4cfa";
+    inline std::string ClientVersion = "version-a6be0dc9d0dd480e";
 
     namespace FFlagList {
          inline constexpr uintptr_t Pointer = 0x8390188;
@@ -920,6 +920,7 @@ namespace FFlagOffsets {
          inline constexpr uintptr_t AvatarCreationMaxPollingFailures = 0x7ab7848;
          inline constexpr uintptr_t AvatarCreationPollingIntervalSeconds = 0x7ab7820;
          inline constexpr uintptr_t AvatarCreationPollingTimeoutSeconds = 0x7ab77f8;
+         inline constexpr uintptr_t AvatarCreationServiceMockSelfieInput = 0x73ca7ac;
          inline constexpr uintptr_t AvatarEditorServiceClientFeatureHeader = 0x833a868;
          inline constexpr uintptr_t AvatarEditorServiceCountersPercent = 0x7aaf480;
          inline constexpr uintptr_t AvatarEditorServiceCreateOutfitSupportsGears = 0x6dad018;
@@ -8373,6 +8374,7 @@ namespace FFlagOffsets {
          inline constexpr uintptr_t PerformanceControlFreeOsMemTimeWindowMs = 0x7a43108;
          inline constexpr uintptr_t PerformanceControlFreeTotalOsMemHundredthsUpperBound = 0x7a43288;
          inline constexpr uintptr_t PerformanceControlHarmonyComputeCoordinator = 0x7a42a60;
+         inline constexpr uintptr_t PerformanceControlHarmonyMemoryPressureCallbackEnabled = 0x74536d7;
          inline constexpr uintptr_t PerformanceControlHeadroomHundredthsPct = 0x7a42898;
          inline constexpr uintptr_t PerformanceControlHighPressurePenaltyBufferPercent = 0x7a43338;
          inline constexpr uintptr_t PerformanceControlHistoricalDataAggregationMemoryBufferModificationName = 0x7a434e0;
