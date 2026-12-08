@@ -4,16 +4,16 @@
 /*              https://github.com/Luqqzin/Luqqzstrap          
 /* -------------------------------------------------------------
 /*  Dumped With     : Luqqzstrap Native PE Dumper v1.0
-/*  Roblox Version  : version-a6be0dc9d0dd480e
-/*  Dumped At       : 11:19 08/12/2026 (GMT)
-/*  Total Offsets   : 14492
+/*  Roblox Version  : version-70bb79661b974de9
+/*  Dumped At       : 22:34 08/12/2026 (GMT)
+/*  Total Offsets   : 14493
 /* =============================================================
 */
 
 #include <cstdint>
 #include <string>
 namespace FFlagOffsets {
-    inline std::string ClientVersion = "version-a6be0dc9d0dd480e";
+    inline std::string ClientVersion = "version-70bb79661b974de9";
 
     namespace FFlagList {
          inline constexpr uintptr_t Pointer = 0x8390188;
@@ -13822,6 +13822,7 @@ namespace FFlagOffsets {
          inline constexpr uintptr_t VideoTrace = 0x7a76600;
          inline constexpr uintptr_t VideoUsageBasedAnalyticsThrottling = 0x83478e8;
          inline constexpr uintptr_t VideoUsageEnabled = 0x83476a8;
+         inline constexpr uintptr_t VideoUsageLabelAllowlistCsv = 0x76eaa2d;
          inline constexpr uintptr_t VideoUseFullScreenResolutionConstraints = 0x816ed40;
          inline constexpr uintptr_t VideoUseRenderBufferResolutionConstraint = 0x816ed58;
          inline constexpr uintptr_t VideoUseVideoServiceContentImplBase = 0x816f3f8;
