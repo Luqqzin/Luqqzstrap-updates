@@ -4,8 +4,8 @@
 /*              https://github.com/Luqqzin/Luqqzstrap          
 /* -------------------------------------------------------------
 /*  Dumped With     : Luqqzstrap Native PE Dumper v1.0
-/*  Roblox Version  : version-43c2aca1168645f1
-/*  Dumped At       : 23:26 18/12/2026 (GMT)
+/*  Roblox Version  : version-c1f9d027352b4852
+/*  Dumped At       : 02:30 19/12/2026 (GMT)
 /*  Total Offsets   : 14493
 /* =============================================================
 */
@@ -13,7 +13,7 @@
 #include <cstdint>
 #include <string>
 namespace FFlagOffsets {
-    inline std::string ClientVersion = "version-43c2aca1168645f1";
+    inline std::string ClientVersion = "version-c1f9d027352b4852";
 
     namespace FFlagList {
          inline constexpr uintptr_t Pointer = 0x8390188;
